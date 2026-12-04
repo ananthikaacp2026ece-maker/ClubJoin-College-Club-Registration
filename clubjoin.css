@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f1f5ff;
+  color: #26324a;
+  min-height: 100vh;
+}
+
+header {
+  background: #3157c8;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+header h1 { font-size: 34px; margin-bottom: 7px; }
+
+main {
+  width: min(900px, 92%);
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px #1e3a8a14;
+}
+
+h2 { color: #2446a8; margin-bottom: 20px; }
+
+label {
+  display: block;
+  margin: 13px 0 6px;
+  font-weight: bold;
+}
+
+input, select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+  background: white;
+}
+
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: 0;
+  border-radius: 7px;
+  background: #3157c8;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover { background: #2446a8; }
+
+#message { margin-top: 12px; font-size: 14px; }
+.success { color: #16803c; }
+.error { color: #c62828; }
+
+.student {
+  padding: 13px;
+  margin-bottom: 10px;
+  background: #f1f5ff;
+  border-left: 4px solid #3157c8;
+  border-radius: 7px;
+  line-height: 1.6;
+}
+
+.empty { color: #64748b; }
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #64748b;
+}
+
+@media (max-width: 650px) {
+  main { grid-template-columns: 1fr; }
+}

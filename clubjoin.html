@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClubJoin - College Club Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ClubJoin</h1>
+    <p>Find your passion. Join your club.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Student Registration</h2>
+      <form id="clubForm">
+        <label for="name">Student Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="department">Department</label>
+        <select id="department" required>
+          <option value="">Select Department</option>
+          <option>Computer Science</option>
+          <option>Electronics and Communication</option>
+          <option>Electrical and Electronics</option>
+          <option>Mechanical</option>
+          <option>Civil</option>
+          <option>Information Technology</option>
+        </select>
+
+        <label for="email">Email</label>
+        <input type="text" id="email" placeholder="example@gmail.com" required>
+
+        <label for="club">Choose a Club</label>
+        <select id="club" required>
+          <option value="">Select Club</option>
+          <option>Technical Club</option>
+          <option>Cultural Club</option>
+          <option>Sports Club</option>
+          <option>Photography Club</option>
+          <option>Literary Club</option>
+          <option>Environmental Club</option>
+        </select>
+
+        <button type="submit">Register Now</button>
+        <p id="message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Registered Students</h2>
+      <div id="studentList">
+        <p class="empty">No students registered yet.</p>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 ClubJoin</footer>
+  <script src="script.js"></script>
+</body>
+</html>
